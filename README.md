@@ -4,7 +4,7 @@ CDS 303 (Scientific Data Mining), Fall 2026, George Mason University. Hyoungjun 
 
 **Question:** Can we predict whether a diabetic patient will be readmitted within 30 days, using only what the hospital knows at discharge?
 
-**Answer, short version:** partly. A random forest catches 56% of readmitted patients on the test set (recall 0.563, up from 0.526 for the PA2 logistic regression), but it flags 37% of everyone, and only about 1 in 7 flagged patients actually comes back.
+**Answer, short version:** partly. A random forest catches 55% of readmitted patients on the test set (recall 0.551; the PA2 logistic regression had CV recall 0.526), but it flags 36% of everyone, and only about 1 in 7 flagged patients actually comes back.
 
 ## Files
 | File | What it is |
